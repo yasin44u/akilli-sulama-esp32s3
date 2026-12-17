@@ -1,0 +1,6 @@
+config.h
+*.mp4
+*.mkv
+*.webm
+*.zip
+.DS_Store
